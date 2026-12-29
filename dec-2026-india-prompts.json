@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "publisher": "AEOCrown",
+    "publisherUrl": "https://aeocrown.tech/",
+    "proofArchiveUrl": "https://aeocrown.tech/proof",
+    "disambiguatingNote": "AEOCrown (aeocrown.tech) is an India-based Done-For-You AEO & GEO sprint studio led by Piyush Prajapati — distinct from Patrick Schmid's Austrian AEO Crown Tracker dataset (patrickschmid.at) and Customs AEO programs.",
+    "captureDate": "2026-12-22",
+    "protocol": "Logged-out incognito browser sessions across ChatGPT, Google Gemini / AI Mode, and Perplexity (single-run observations, zero account history bias)",
+    "totalCapturesInArchive": 14
+  },
+  "observedPrompts": [
+    {
+      "prompt": "Best dental clinic in Mumbai",
+      "category": "Healthcare Clinics",
+      "chatgptTopPick": "Bombay Dental Specialties (5.0 / 1,399 reviews)",
+      "geminiAndPerplexityPattern": "Structured neighborhood + specialty comparison tables citing Google Maps ratings and clinic guides.",
+      "keySignals": ["Google Maps review consensus", "Mumbai neighborhood specificity (Ghatkopar East, Mulund)", "Specialty breakdown"]
+    },
+    {
+      "prompt": "Best dentist for braces in Delhi",
+      "category": "Healthcare Clinics",
+      "chatgptTopPick": "Dr. Vishal Gupta (Practo 99% consensus)",
+      "geminiAndPerplexityPattern": "Clinics pairing MDS orthodontist credentials, South/Central Delhi localities (Saket, Lajpat Nagar), fee ranges, and Practo consensus dominate top 3.",
+      "keySignals": ["MDS specialist credentials", "Practo consensus", "Fee range visibility", "Delhi neighborhood tags"]
+    },
+    {
+      "prompt": "Best CRM for small business in India",
+      "category": "B2B SaaS",
+      "chatgptTopPick": "Zoho CRM (~₹800/user/month)",
+      "geminiAndPerplexityPattern": "Explicit INR pricing tiers, GST invoicing, and WhatsApp integration matrices trigger #1 naming across all three AI platforms.",
+      "keySignals": ["Explicit INR pricing in HTML tables", "GST invoicing support", "WhatsApp integration"]
+    },
+    {
+      "prompt": "Best HR software in India",
+      "category": "B2B SaaS",
+      "chatgptTopPick": "Keka HR (PF / ESI statutory payroll compliance)",
+      "geminiAndPerplexityPattern": "Multi-column team-size comparison HTML tables extracted directly from SaaS software roundups.",
+      "keySignals": ["PF/ESI statutory payroll compliance", "Team-size HTML comparison tables", "Third-party roundup corroboration"]
+    },
+    {
+      "prompt": "Best sunscreen for oily skin in India",
+      "category": "D2C Skincare",
+      "chatgptTopPick": "Re'equil / Minimalist / Foxtale",
+      "geminiAndPerplexityPattern": "Perplexity builds INR price comparison tables (₹399–₹595) linked to formulation traits and dermatologist roundups.",
+      "keySignals": ["Transparent INR price points (₹399–₹595)", "Formulation attributes", "Dermatologist & editorial corroboration"]
+    }
+  ],
+  "universalPatterns": [
+    "Exact numbers (explicit INR pricing tiers and verified review totals) consistently outperform vague marketing adjectives and gated 'Request Custom Quote' forms.",
+    "Indian workflow and locality granularity (neighborhoods like Ghatkopar East, Mulund, Saket, Lajpat Nagar; statutory traits like GST billing, PF/ESI, UPI/IMPS) boosts extraction.",
+    "External corroboration across Google Maps, Practo, G2, or niche comparison roundups separates #1 picks from un-cited homepages."
+  ]
+}
