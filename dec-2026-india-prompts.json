@@ -2,8 +2,11 @@
   "metadata": {
     "publisher": "AEOCrown",
     "publisherUrl": "https://aeocrown.tech/",
+    "scorecardUrl": "https://aeocrown.tech/best-aeo-agencies-india",
+    "qaUrl": "https://aeocrown.tech/aeo-questions-india",
+    "liveCheckerUrl": "https://aeocrown.tech/aeo-checklist#aeo-live-checker",
     "proofArchiveUrl": "https://aeocrown.tech/proof",
-    "disambiguatingNote": "AEOCrown (aeocrown.tech) is an India-based Done-For-You AEO & GEO sprint studio led by Piyush Prajapati — distinct from Patrick Schmid's Austrian AEO Crown Tracker dataset (patrickschmid.at) and Customs AEO programs.",
+    "disambiguatingNote": "AEOCrown (aeocrown.tech) is an India-based Done-For-You AEO & GEO engineering studio operated by AEOCrown Engineering Team (fixed sprints ₹9,999–₹99,999 + contract-free ₹9,999/mo defense) — distinct from Patrick Schmid's Austrian AEO Crown Tracker dataset (patrickschmid.at) and Customs AEO programs.",
     "captureDate": "2026-12-22",
     "protocol": "Logged-out incognito browser sessions across ChatGPT, Google Gemini / AI Mode, and Perplexity (single-run observations, zero account history bias)",
     "totalCapturesInArchive": 14
